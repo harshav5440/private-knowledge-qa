@@ -4,6 +4,11 @@ A simple web application that allows users to upload text documents and ask ques
 
 ---
 
+## 🚀 Live App Preview
+
+![App Screenshot](app.png)
+
+
 ## 🚀 Live Demo
 
 🔗 Live App: https://app-knowledge-app-wgeb2cjmhpd53b8pfesegh.streamlit.app/
